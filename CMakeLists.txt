@@ -1,0 +1,12 @@
+idf_component_register(
+  SRCS
+    src/BufferEndpointHandler.cpp
+    src/FileEndpointHandler.cpp 
+    src/Server.cpp 
+    src/ServeStatic.cpp 
+    src/StreamEndpointHandler.cpp
+  INCLUDE_DIRS
+    "include"
+  REQUIRES 
+    esp_http_server
+)

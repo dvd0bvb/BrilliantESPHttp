@@ -1,0 +1,5 @@
+build
+.cache
+**/dependencies.lock
+**/sdkconfig*
+managed_components
