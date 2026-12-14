@@ -1,5 +1,5 @@
 version: "0.1.0"
 description: "Modern C++ wrapper around ESP-IDF esp_wifi and related network services"
-url: "https://github.com/dvd0bvb/BrilliantESPWifi"
+url: "https://github.com/dvd0bvb/BrilliantESPHttp"
 dependencies:
   idf: ">=6.1"
